@@ -1,0 +1,62 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    
+}
+/* body{
+    background-image: url("https://bizdomfs.blob.core.windows.net/post-image/f190ecb2-f027-424c-ae81-b8e89d654668.webp");
+    
+} */
+#nav{
+    height: 50px;
+    width: 1535px;
+    background-color: rgb(247, 127, 147);
+}
+#nav>h1{
+    text-align: center;
+    text-transform: capitalize;
+    font-style: oblique;
+    color: white;
+    text-shadow: 35ric;
+}
+#box{
+    background-color: rgb(239, 113, 134);
+    height: 500px;
+    width: 370px;
+    position: absolute;
+    top: 180px;
+    left: 550px;
+    box-shadow: 5px 5px 60px 15px white;
+    
+}
+#box01{
+    position: absolute;
+    top: 25%;
+    left: 15%;
+     margin-bottom: 5px;
+  text-align: center;
+}
+#box01 label{
+    font-size: 20px;
+  color: #0b0b0b;
+  display:flex;
+  margin-bottom: 10px;
+}
+#box01 input{
+    margin-right: 5px;
+    display:flex;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+.loginbutton{
+    font-size: 20px;
+    padding: 8px 8px 8px 8px;
+    margin-bottom: 8px;
+    margin-top: 8px;
+}
+h1{
+    margin-top: 20px;
+}

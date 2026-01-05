@@ -1,0 +1,163 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+  
+}
+body{
+    overflow-x: hidden;
+}
+#top{
+    height: 40px;
+    width: 1535px;
+    background-color: rgb(229, 62, 62);
+}
+#top>li{
+     display: flex;
+    list-style:none;
+    justify-content:space-evenly;
+    position: relative;
+    top: 11px;
+    font-style: italic;
+    font-size: 23px;
+    font-weight: 500;
+    color: rgb(255, 255, 255);  
+}
+#top>li>ul:hover{
+    color: red;
+}
+#top>li>ul{
+    word-spacing: 8px;
+}
+#demo{
+     position: relative;
+    right: -10px;
+    bottom: 7px;
+    cursor: context-menu;
+}
+#top1>ul{
+    position: absolute;
+    top: 10px;
+    left: 30px;
+    display: flex;
+    list-style:none;
+    position: relative;
+    grid-column-gap: 80px;
+}
+a{
+    position: absolute;
+    top: -25px;
+    text-decoration: none;
+    color: rgb(6, 0, 5);
+    position: relative;
+    grid-column-gap: 80px;
+    font-size: 16px;
+}
+a:hover{
+    color: rgb(243, 5, 5);
+   
+}
+
+#top2>ul>li:hover{
+    color: rgb(0, 0, 0);
+}
+#list{
+    height: 80px;
+    width: 150px;
+}
+#top2>ul{
+    display: flex;
+    position: relative;
+    top: 0px;
+    justify-content: flex-end;
+    list-style: none;
+    grid-column-gap: 200px;
+    
+}
+#top3{
+    height: 100px;
+    width: 100px;
+}
+#shopnow{
+    color: white;
+    background-color:red ;
+   padding: 5px 5px 5px;
+    position: absolute;
+    top: 600px;
+    left: 660px;
+    
+}
+#top3>h2{
+    color:white;
+     position: absolute;
+    top: 460px;
+    left: 620px;
+    word-spacing: 30px;
+    letter-spacing: 5px;
+}
+#top3>h3{
+    color:white;
+     position: absolute;
+    top: 510px;
+    left: 490px;
+    word-spacing: 6px;
+    letter-spacing: 5px;
+    font-size: 50px;
+}
+#top4>h2{
+    color: red;
+    text-align: center;
+}
+#top4>h1{
+    color: black;
+    text-transform: capitalize;
+    text-align: center;
+    text-transform: uppercase;
+    font-style: oblique;
+}
+#top4>p{
+    color: rgb(88, 83, 83);
+    text-align: center;
+    text-shadow: black;
+}
+#top401{
+    position:absolute;
+    left:30px;
+}
+#top401>p{
+    color: rgb(52, 50, 50);
+    height: 200px;
+    width: 650px;
+    font-size: 20px
+    ;
+}
+#imagesline1{
+  display: flex;
+    overflow-x: scroll;
+    cursor: pointer;
+    height: 300px;
+    width: 1800px;
+    margin-right: 100%;
+    
+}
+
+#top402{
+    position: absolute;
+    left:680px; 
+   
+    
+}
+.list{
+    list-style: none;
+    margin-top: 20px;
+    margin-bottom: 1px;
+}
+#top403{
+ position: absolute;
+    left:1010px;   
+}
+
+
+
+
+

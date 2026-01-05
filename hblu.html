@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        #cpnav{
+            height: 70px;
+            width: 1535px;
+            background-color: rgb(234, 28, 28);
+            margin-bottom: 10px;
+        }
+        #cpnav>h1{
+            color: white;
+            font-style: oblique;
+            text-align: center;
+            padding-top: 15px;
+            word-spacing: 20px;
+            letter-spacing: 4px;
+        }
+        #left>img{
+            position: absolute;
+           left: 110px;
+            height: 300px;
+            width: 300px;
+            border-radius: 20px;
+            border: 10px solid white;
+            box-shadow: 10px 10px 10px 10px  rgb(210, 136, 136);
+            margin-bottom: 100px;
+        }
+        #details{
+            position: absolute;
+            top: 410px;
+            left: 110px;
+            color: aliceblue;
+
+        }
+         body::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url("https://tse2.mm.bing.net/th/id/OIP.B3LefQYWdp1LcUPk0NpoJgAAAA?pid=Api&P=0&h=220") no-repeat center center/cover;
+  filter: blur(8px);   /* controls blurness */
+  z-index: -1;         /* keep it behind content */
+}
+        #details label{
+            font-size: 35px;
+        }
+        #h4{
+            height: 40px;
+            width: 180px;
+            border: 5px solid black;
+        }
+        #h5{
+            color: white;
+            font-size: 20px;
+            background-color: rgb(9, 21, 238);
+            padding: 5px 75px 5px;
+            border: 1px solid white ;
+            box-shadow: 8px 3px 6px 3px  rgb(210, 136, 136);
+            cursor: pointer;
+        }
+         #right>img{
+            position: relative;
+            margin-top: 20px;
+            left: 750px;
+            height: 550px;
+           width: 700px;
+           border-radius: 30px;
+           box-shadow: 0px 10px 10px 10px;
+           animation-duration: 2s;
+           animation-iteration-count: infinite;
+           animation-delay: 1s;
+           animation-name: hs;
+
+        }
+        @keyframes hs {
+            from{
+                height: 550px;
+           width: 700px;
+            }
+            to{
+                height: 590px;
+           width: 750px;
+           
+            
+        }}
+         #down>p{
+    color: rgb(88, 83, 83);
+    text-align: center;
+    text-shadow: black;
+}
+
+    #down1{
+    position:absolute;
+    top: 750px;
+    left:30px;
+}
+#down1>p{
+    color: rgb(52, 50, 50);
+    height: 200px;
+    width: 650px;
+    font-size: 20px
+    ;
+}
+#down2{
+    position: absolute;
+    top:750px ;
+    left:680px;  
+}
+#down3{
+ position: absolute;
+ top: 750px;
+    left:1010px;   
+}
+.list{
+    list-style: none;
+    margin-top: 15px;
+}
+    </style>
+</head>
+<body>
+    <div id="cpnav">
+        <h1>BUY 1KG GET 1KG !!!</h1>  
+    </div>
+    <div id="left">
+        <img src="https://bizdomfs.blob.core.windows.net/post-image/53209a29-20c8-47b9-ad61-3da66fe3e77d.webp" alt="">
+        <div id="details">
+        <h1>Blueberry</h1>
+        <br>
+        <h2>0.5 Kg - 490/-</h2>
+<br>
+        <h2>1 Kg + 0.5 Kg - 890/-</h2>
+        <br><br>
+         <label>Quantity : </label>
+        <input type="number" id="h4"><br><br>
+       <input type="submit" id="h5" value="BUY NOW">
+        </div>
+    </div>
+    <div id="right">
+         <img src="https://cdn.vectorstock.com/i/1000v/49/18/red-sticker-special-offer-tag-vector-1544918.avif" alt="">
+    </div>
+    <div id="down">
+        <div id="down1">
+             <img src="https://bizdomfs.blob.core.windows.net/post-image/64a9e886-3ebd-4647-b199-feb1ec6f2ce5.png"  alt=""><br><br>
+                <p>Order Fresh Cream Cake online and get them Delivered free. <br> Serving in Bangalore, Chennai, Tiruvallur, Kancheepuram, <br> Coimbatore, Madurai and Hyderabad and so on....</p>
+        </div>
+        <div id="down2">
+            <h1>Quick Links</h1>
+                <ul>
+                    <li class="list">FAQ</li>
+                    <li class="list">Terms and Conditions</li>
+                    <li class="list">Policy</li>
+                    <li class="list">Store List</li>
+                    <li class="list">Gallery</li>
+                </ul>
+        </div>
+        <div id="down3">
+            <h1>STORE INFORMATION </h1>
+                <ul>
+                    <li class="list"> ADDRESS : FB CAKES PRODUCTIONS, NO:22,SUDHARSAN NAGAR,THIRUMULLAIVOYAL,CHENNAI-600062,TAMILNADU</li>
+                    <li class="list"> Contact Us : +91 9003432888</li>
+                    <li class="list">Email Us : Support@fbcakes.com</li>
+                </ul>
+        </div>
+    </div>
+</body>
+</html>
